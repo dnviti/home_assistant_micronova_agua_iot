@@ -43,3 +43,33 @@ async def test_sync_clock_writes_time_and_date(aguaiot_mock):
         },
         limit_value_raw=True,
     )
+
+
+@pytest.mark.asyncio
+async def test_sync_clock_accepts_zero_hour_and_minute_when_set_min_is_one(
+    aguaiot_mock,
+):
+    aguaiot_mock._request_writing = AsyncMock()
+    register_map = {
+        key: {
+            **desc,
+            "formula_inverse": "#-2000" if key == "calendar_year_set" else "#",
+            "set_min": 1 if key in ("clock_hour_set", "clock_minute_set") else 0,
+            "is_hex": False,
+        }
+        for key, desc in REGISTER_MAP.items()
+    }
+    device = build_device_from_fixture(aguaiot_mock, "test", register_map)
+
+    await device.sync_clock(datetime(2026, 11, 14, 0, 0, tzinfo=UTC))
+
+    aguaiot_mock._request_writing.assert_awaited_once_with(
+        device,
+        {
+            "clock_hour_set": 0,
+            "clock_minute_set": 0,
+            "calendar_day_set": 14,
+            "calendar_month_set": 11,
+            "calendar_year_set": 26,
+        },
+    )

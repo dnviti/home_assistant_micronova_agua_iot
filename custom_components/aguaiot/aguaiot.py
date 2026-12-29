@@ -38,6 +38,10 @@ EEPROM_OFFSET_THRESHOLD = 32768
 # RAM command registers that must never be suppressed as no-ops.
 _COMMAND_REGISTERS = frozenset({"status_managed_get", "allarm_reset_set"})
 
+# Clock registers that are 0-based (00:xx / xx:00) even when a register map
+# declares set_min=1.
+_ZERO_BASED_CLOCK_REGISTERS = frozenset({"clock_hour_set", "clock_minute_set"})
+
 
 class aguaiot:
     def __init__(
@@ -671,6 +675,11 @@ class Device:
 
         set_min = self.__register_map_dict[item]["set_min"]
         set_max = self.__register_map_dict[item]["set_max"]
+        if (
+            item in _ZERO_BASED_CLOCK_REGISTERS
+            or canonical_key(item) in _ZERO_BASED_CLOCK_REGISTERS
+        ) and set_min > 0:
+            set_min = 0
 
         if (
             not limit_value_raw

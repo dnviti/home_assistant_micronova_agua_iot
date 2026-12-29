@@ -818,6 +818,12 @@ SWITCHES = (
         device_class=SwitchDeviceClass.SWITCH,
         entity_category=EntityCategory.CONFIG,
     ),
+    SwitchEntityDescription(
+        key="chrono_week_enable_set",
+        name="Chrono Schedule",
+        icon="mdi:calendar-clock",
+        device_class=SwitchDeviceClass.SWITCH,
+    ),
 )
 
 BUTTONS = (

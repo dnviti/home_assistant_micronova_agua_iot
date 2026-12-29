@@ -10,7 +10,8 @@
     "sensor.alfaplam_status_get": "Status",
     "sensor.alfaplam_temp_air_get": "Air Temperature",
     "sensor.alfaplam_temp_gas_flue_get": "Smoke Temperature",
-    "sensor.alfaplam_temp_water_get": "Water Temperature"
+    "sensor.alfaplam_temp_water_get": "Water Temperature",
+    "switch.alfaplam_chrono_week_enable_set": "Chrono Schedule"
   },
   "app-o-bien": {
     "button.app-o-bien_sync_clock": "Sync Clock",
@@ -26,6 +27,7 @@
     "sensor.app-o-bien_status_get": "Status",
     "sensor.app-o-bien_temp_air_get": "Air Temperature",
     "sensor.app-o-bien_temp_gas_flue_get": "Smoke Temperature",
+    "switch.app-o-bien_chrono_week_enable_set": "Chrono Schedule",
     "switch.app-o-bien_standby_set": "Standby"
   },
   "bronpi": {
@@ -39,7 +41,8 @@
     "sensor.bronpi_real_power_get": "Real Power",
     "sensor.bronpi_status_get": "Status",
     "sensor.bronpi_temp_air_get": "Air Temperature",
-    "sensor.bronpi_temp_gas_flue_get": "Smoke Temperature"
+    "sensor.bronpi_temp_gas_flue_get": "Smoke Temperature",
+    "switch.bronpi_chrono_week_enable_set": "Chrono Schedule"
   },
   "evacalor": {
     "button.evacalor_sync_clock": "Sync Clock",
@@ -52,7 +55,8 @@
     "sensor.evacalor_status_get": "Status",
     "sensor.evacalor_temp_air_get": "Air Temperature",
     "sensor.evacalor_temp_gas_flue_get": "Smoke Temperature",
-    "sensor.evacalor_temp_water_get": "Water Temperature"
+    "sensor.evacalor_temp_water_get": "Water Temperature",
+    "switch.evacalor_chrono_week_enable_set": "Chrono Schedule"
   },
   "go_heat": {
     "climate.go_heat": null,
@@ -76,6 +80,7 @@
     "sensor.jollymec_ext_thermostat_status_get": "Status",
     "sensor.jollymec_ext_thermostat_temp_air_get": "Air Temperature",
     "sensor.jollymec_ext_thermostat_temp_gas_flue_get": "Smoke Temperature",
+    "switch.jollymec_ext_thermostat_chrono_week_enable_set": "Chrono Schedule",
     "switch.jollymec_ext_thermostat_standby_set": "Standby"
   },
   "jollymec_wood": {
@@ -90,6 +95,7 @@
     "sensor.jollymec_wood_temp_air_get": "Air Temperature",
     "sensor.jollymec_wood_temp_gas_flue_get": "Smoke Temperature",
     "sensor.jollymec_wood_temp_legna_get": "Wood Temperature",
+    "switch.jollymec_wood_chrono_week_enable_set": "Chrono Schedule",
     "switch.jollymec_wood_standby_set": "Standby"
   },
   "klover": {
@@ -104,6 +110,7 @@
     "sensor.klover_status_get": "Status",
     "sensor.klover_temp_air_get": "Air Temperature",
     "sensor.klover_temp_probe_k_get": "Flame Temperature",
+    "switch.klover_chrono_week_enable_set": "Chrono Schedule",
     "switch.klover_standby_set": "Standby"
   },
   "klover_home_water": {
@@ -120,7 +127,8 @@
     "sensor.klover_home_water_status_get": "Status",
     "sensor.klover_home_water_temp_probe_k_get": "Flame Temperature",
     "sensor.klover_home_water_temp_water_get": "Water Temperature",
-    "sensor.klover_home_water_temp_water_puffer_get": "Puffer Temperature"
+    "sensor.klover_home_water_temp_water_puffer_get": "Puffer Temperature",
+    "switch.klover_home_water_chrono_week_enable_set": "Chrono Schedule"
   },
   "loto_multiair": {
     "button.loto_multiair_sync_clock": "Sync Clock",
@@ -175,6 +183,7 @@
     "sensor.nobis_a11_temp_gas_flue_get": "Smoke Temperature",
     "sensor.nobis_a11_temp_probe_k_get": "Flame Temperature",
     "sensor.nobis_a11_vent_front2_get": "Real Vent Front",
+    "switch.nobis_a11_chrono_week_enable_set": "Chrono Schedule",
     "switch.nobis_a11_fun_auto_set": "Auto Mode",
     "switch.nobis_a11_fun_pwf_set": "Powerful Mode"
   },
@@ -201,6 +210,7 @@
     "sensor.nobis_canalization_temp_gas_flue_get": "Smoke Temperature",
     "sensor.nobis_canalization_temp_probe_k_get": "Flame Temperature",
     "sensor.nobis_canalization_vent_front2_get": "Real Vent Front",
+    "switch.nobis_canalization_chrono_week_enable_set": "Chrono Schedule",
     "switch.nobis_canalization_fun_auto_set": "Auto Mode",
     "switch.nobis_canalization_fun_pwf_set": "Powerful Mode"
   },
@@ -227,6 +237,7 @@
     "sensor.nobis_canalization2_temp_gas_flue_get": "Smoke Temperature",
     "sensor.nobis_canalization2_temp_probe_k_get": "Flame Temperature",
     "sensor.nobis_canalization2_vent_front2_get": "Real Vent Front",
+    "switch.nobis_canalization2_chrono_week_enable_set": "Chrono Schedule",
     "switch.nobis_canalization2_fun_auto_set": "Auto Mode",
     "switch.nobis_canalization2_fun_pwf_set": "Powerful Mode"
   },
@@ -251,6 +262,7 @@
     "sensor.nobis_fi_temp_gas_flue_get": "Smoke Temperature",
     "sensor.nobis_fi_temp_probe_k_get": "Flame Temperature",
     "sensor.nobis_fi_vent_front2_get": "Real Vent Front",
+    "switch.nobis_fi_chrono_week_enable_set": "Chrono Schedule",
     "switch.nobis_fi_fun_auto_set": "Auto Mode",
     "switch.nobis_fi_fun_pwf_set": "Powerful Mode"
   },
@@ -278,6 +290,7 @@
     "sensor.nobis_hybrid_temp_gas_flue_get": "Smoke Temperature",
     "sensor.nobis_hybrid_temp_probe_k_get": "Flame Temperature",
     "sensor.nobis_hybrid_vent_front2_get": "Real Vent Front",
+    "switch.nobis_hybrid_chrono_week_enable_set": "Chrono Schedule",
     "switch.nobis_hybrid_fun_auto_set": "Auto Mode",
     "switch.nobis_hybrid_fun_pwf_set": "Powerful Mode"
   },
@@ -302,6 +315,7 @@
     "sensor.nobis_turbo_temp_gas_flue_get": "Smoke Temperature",
     "sensor.nobis_turbo_temp_probe_k_get": "Flame Temperature",
     "sensor.nobis_turbo_vent_front2_get": "Real Vent Front",
+    "switch.nobis_turbo_chrono_week_enable_set": "Chrono Schedule",
     "switch.nobis_turbo_fun_auto_set": "Auto Mode",
     "switch.nobis_turbo_fun_pwf_set": "Powerful Mode"
   },
@@ -332,6 +346,7 @@
     "sensor.nobis_vent_rear_temp_rear2_get": "Vent Rear Temperature",
     "sensor.nobis_vent_rear_vent_front2_get": "Real Vent Front",
     "sensor.nobis_vent_rear_vent_rear2_get": "Real Vent Rear",
+    "switch.nobis_vent_rear_chrono_week_enable_set": "Chrono Schedule",
     "switch.nobis_vent_rear_fun_auto_set": "Auto Mode",
     "switch.nobis_vent_rear_fun_pwf_set": "Powerful Mode"
   },
@@ -366,6 +381,7 @@
     "sensor.nobis_water_temp_probe_k_get": "Flame Temperature",
     "sensor.nobis_water_vent_front_get": "Real Vent Front",
     "sensor.nobis_water_vie_3_get": "Three-way Valve",
+    "switch.nobis_water_chrono_week_enable_set": "Chrono Schedule",
     "switch.nobis_water_sleep_mode_set": "Sleep Mode"
   },
   "nordic_fire_boiler": {
@@ -380,7 +396,8 @@
     "sensor.nordic_fire_boiler_real_power_get": "Real Power",
     "sensor.nordic_fire_boiler_status_get": "Status",
     "sensor.nordic_fire_boiler_temp_probe_k_get": "Flame Temperature",
-    "sensor.nordic_fire_boiler_temp_water_puffer_get": "Puffer Temperature"
+    "sensor.nordic_fire_boiler_temp_water_puffer_get": "Puffer Temperature",
+    "switch.nordic_fire_boiler_chrono_week_enable_set": "Chrono Schedule"
   },
   "piazza_vent_front": {
     "button.piazza_vent_front_sync_clock": "Sync Clock",
@@ -533,6 +550,7 @@
     "sensor.ravelli_canalization_status_get": "Status",
     "sensor.ravelli_canalization_temp_air_get": "Air Temperature",
     "sensor.ravelli_canalization_temp_probe_k_get": "Flame Temperature",
+    "switch.ravelli_canalization_chrono_week_enable_set": "Chrono Schedule",
     "switch.ravelli_canalization_standby_set": "Standby"
   },
   "ravelli_canalization_single": {

@@ -68,6 +68,7 @@
     "sensor.go_heat_temp_gas_flue_get": "Smoke Temperature"
   },
   "jollymec_ext_thermostat": {
+    "binary_sensor.jollymec_ext_thermostat_w_p_braciere_get": "Brazier Cleaning",
     "button.jollymec_ext_thermostat_allarm_reset_set": "Reset Alarm",
     "button.jollymec_ext_thermostat_sync_clock": "Sync Clock",
     "climate.jollymec_ext_thermostat": null,
@@ -84,6 +85,7 @@
     "switch.jollymec_ext_thermostat_standby_set": "Standby"
   },
   "jollymec_wood": {
+    "binary_sensor.jollymec_wood_w_p_braciere_get": "Brazier Cleaning",
     "button.jollymec_wood_allarm_reset_set": "Reset Alarm",
     "button.jollymec_wood_sync_clock": "Sync Clock",
     "climate.jollymec_wood": null,
@@ -292,7 +294,8 @@
     "sensor.nobis_hybrid_vent_front2_get": "Real Vent Front",
     "switch.nobis_hybrid_chrono_week_enable_set": "Chrono Schedule",
     "switch.nobis_hybrid_fun_auto_set": "Auto Mode",
-    "switch.nobis_hybrid_fun_pwf_set": "Powerful Mode"
+    "switch.nobis_hybrid_fun_pwf_set": "Powerful Mode",
+    "switch.nobis_hybrid_prenota_off_set": "Stop After Wood"
   },
   "nobis_turbo": {
     "binary_sensor.nobis_turbo_popup_door_open_get": "Door Open",
@@ -348,7 +351,8 @@
     "sensor.nobis_vent_rear_vent_rear2_get": "Real Vent Rear",
     "switch.nobis_vent_rear_chrono_week_enable_set": "Chrono Schedule",
     "switch.nobis_vent_rear_fun_auto_set": "Auto Mode",
-    "switch.nobis_vent_rear_fun_pwf_set": "Powerful Mode"
+    "switch.nobis_vent_rear_fun_pwf_set": "Powerful Mode",
+    "switch.nobis_vent_rear_prenota_off_set": "Stop After Wood"
   },
   "nobis_water": {
     "binary_sensor.nobis_water_popup_boiler_fault_get": "Boiler Fault",

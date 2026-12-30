@@ -62,6 +62,12 @@ class AguaIOTButtonEntityDescription(ButtonEntityDescription):
 
 
 @dataclass
+class AguaIOTSwitchEntityDescription(SwitchEntityDescription):
+    force_enabled: bool = False
+    on_value: int | None = None
+
+
+@dataclass
 class AguaIOTCanalizationEntityDescription(ClimateEntityDescription):
     key_temp_set: str | None = None
     key_temp_get: str | None = None
@@ -432,6 +438,14 @@ BINARY_SENSORS = (
         force_enabled=True,
     ),
     AguaIOTBinarySensorEntityDescription(
+        key="w_p_braciere_get",
+        name="Brazier Cleaning",
+        icon="mdi:broom",
+        icon_on="mdi:alert",
+        device_class=BinarySensorDeviceClass.PROBLEM,
+        force_enabled=True,
+    ),
+    AguaIOTBinarySensorEntityDescription(
         key="thermostat_contact_get",
         name="External Thermostat",
         icon="mdi:electric-switch",
@@ -781,48 +795,62 @@ SENSORS = (
 )
 
 SWITCHES = (
-    SwitchEntityDescription(
+    AguaIOTSwitchEntityDescription(
         key="natural_mode_manual_set",
         name="Natural Mode",
         icon="mdi:fan-off",
         device_class=SwitchDeviceClass.SWITCH,
     ),
-    SwitchEntityDescription(
+    AguaIOTSwitchEntityDescription(
         key="standby_set",
         name="Standby",
         icon="mdi:power-standby",
         device_class=SwitchDeviceClass.SWITCH,
     ),
-    SwitchEntityDescription(
+    AguaIOTSwitchEntityDescription(
         key="fun_auto_set",
         name="Auto Mode",
         icon="mdi:fan-auto",
         device_class=SwitchDeviceClass.SWITCH,
     ),
-    SwitchEntityDescription(
+    AguaIOTSwitchEntityDescription(
         key="fun_pwf_set",
         name="Powerful Mode",
         icon="mdi:speedometer",
         device_class=SwitchDeviceClass.SWITCH,
     ),
-    SwitchEntityDescription(
+    AguaIOTSwitchEntityDescription(
         key="eco_stop_set",
         name="ECO Stop",
         icon="mdi:leaf-off",
         device_class=SwitchDeviceClass.SWITCH,
     ),
-    SwitchEntityDescription(
+    AguaIOTSwitchEntityDescription(
+        key="comfortclima_ability_set",
+        name="Comfort Clima",
+        icon="mdi:thermostat-auto",
+        device_class=SwitchDeviceClass.SWITCH,
+    ),
+    AguaIOTSwitchEntityDescription(
         key="sleep_mode_set",
         name="Sleep Mode",
         icon="mdi:sleep",
         device_class=SwitchDeviceClass.SWITCH,
         entity_category=EntityCategory.CONFIG,
     ),
-    SwitchEntityDescription(
+    AguaIOTSwitchEntityDescription(
         key="chrono_week_enable_set",
         name="Chrono Schedule",
         icon="mdi:calendar-clock",
         device_class=SwitchDeviceClass.SWITCH,
+    ),
+    AguaIOTSwitchEntityDescription(
+        key="prenota_off_set",
+        name="Stop After Wood",
+        icon="mdi:power-off",
+        device_class=SwitchDeviceClass.SWITCH,
+        force_enabled=True,
+        on_value=1,
     ),
 )
 
@@ -887,6 +915,20 @@ NUMBERS = (
         native_min_value=0,
         native_max_value=30,
         force_enabled=True,
+    ),
+    AguaIOTNumberEntityDescription(
+        key="comfortclima_restart_set",
+        name="Comfort Clima Restart Delta",
+        icon="mdi:thermometer-chevron-down",
+        native_step=1,
+        native_unit_of_measurement=UnitOfTemperature.CELSIUS,
+    ),
+    AguaIOTNumberEntityDescription(
+        key="comfortclima_time_set",
+        name="Comfort Clima Time",
+        icon="mdi:timer-outline",
+        native_step=1,
+        native_unit_of_measurement="min",
     ),
     AguaIOTNumberEntityDescription(
         key="p_quality_p12_set",
